@@ -2,7 +2,7 @@
 ## Date: 
 
 ## AIM
-To develop a Django Application to manage an online food delivery platform like Zomato / Swiggy using Object Relational Mapping 
+To develop a Django Application to manage an online food delivery platform like Zomato / Swiggy using Object Relational Mapping (ORM)
 ## DESIGN STEPS
 
 ### STEP 1:
