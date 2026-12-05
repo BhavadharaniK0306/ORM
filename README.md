@@ -31,7 +31,70 @@ Apply the migration files of the created app to the database
 Execute Django admin using localhost and create details for 10 entries
 
 ## PROGRAM
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Food Delivery</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f5f5f5;
+            text-align: center;
+        }
 
+        h1 {
+            color: #e65100;
+        }
+
+        table {
+            margin: auto;
+            width: 85%;
+            border-collapse: collapse;
+            background: white;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #e65100;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Online Food Delivery System</h1>
+    <h3>Available Food Items</h3>
+
+    <table>
+        <tr>
+            <th>Food Name</th>
+            <th>Restaurant</th>
+            <th>Category</th>
+            <th>Price</th>
+            <th>Rating</th>
+            <th>Availability</th>
+        </tr>
+
+        {% for food in foods %}
+        <tr>
+            <td>{{ food.food_name }}</td>
+            <td>{{ food.restaurant_name }}</td>
+            <td>{{ food.category }}</td>
+            <td>₹{{ food.price }}</td>
+            <td>{{ food.rating }}</td>
+            <td>{{ food.is_available|yesno:"Available,Not Available" }}</td>
+        </tr>
+        {% endfor %}
+
+    </table>
+
+</body>
+</html>
 
 
 ## OUTPUT
